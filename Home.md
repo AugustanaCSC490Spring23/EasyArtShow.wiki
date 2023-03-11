@@ -11,3 +11,5 @@ Our team of experts has spent countless hours researching and perfecting Easy Ar
 But don't just take our word for it. Try Easy Art Show for yourself and experience the difference. We're confident that you'll love it as much as we do!
 
 Link to try here: [https://easyartshow-2dbd2.web.app/](https://easyartshow-2dbd2.web.app/)
+
+- Created with ChatGPT.
