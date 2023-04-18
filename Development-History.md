@@ -1,3 +1,9 @@
+### Week 10, 11:
+We are working on the 3D components and learning how to use Three.js in React via react-three-fiber library. Now that we have the core functionalities for Vicky's use case, we have also been doing some research on what other features we might be interested in building.
+
+<img width="1284" alt="Strawberry" src="https://user-images.githubusercontent.com/66185997/232832589-bc7a5cdf-d5ef-46d3-a8c4-3157fa887019.png">
+
+
 ### Mar 9, 2023
 * Added share component which led to QR code and passcode. 
 * Added comment section (comment section only appears when there are pictures). 
