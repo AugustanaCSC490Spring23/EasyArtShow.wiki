@@ -1,5 +1,5 @@
 ### Week 10, 11:
-Sprinting towards Sprint 2, we target to bring back a functional Slideshow which used to work but did not display images in full-screen. For the old version of Slideshow, we use **LightGallery** library but it provides little customizations so we have been looking for alternatives. For Sprint 2 demo, we're using **react-responsive-carousel** as it gives us more control over our "slides" and styling as well as **auto-play** feature. 
+Sprinting towards Sprint 2, we target to bring back a functional Slideshow which used to work but did not display images in full-screen. For the old version of Slideshow, we use **LightGallery** library but it provides little customizations so we have been looking for alternatives. For Sprint 2 demo, we're using **react-responsive-carousel** as it gives us more control over our "slides", i.d autoplay, infinitely looping, callbak handles... Still, the slides are only "100% full viewport" instead of "100% screen size", which is a problem we still need to address.
 
 Mahlet and Nhi build functions that allow the host to have customizations when creating a room as well as editing right. Chris migrated our services from Firebase Storage to Firebase FireStore to facilitate the realtime update function of our rooms.
 
