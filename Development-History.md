@@ -8,6 +8,10 @@ Quin is working on the 3D components and learning how to use Three.js in React v
 <img width="1284" alt="Strawberry" src="https://user-images.githubusercontent.com/66185997/232832589-bc7a5cdf-d5ef-46d3-a8c4-3157fa887019.png">
 
 Now that we have the core functionalities for Vicky's use case, we have been doing some research on what other features we might be interested in building. We also improve the front-end and clean up our codebase a little along the way.
+
+### Apr 21,2023
+* Moved image storage to firebase to allow auto update on
+
 ### Apr 20,2023
 * added public and private features to the rooms
 
