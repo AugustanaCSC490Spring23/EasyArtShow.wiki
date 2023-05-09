@@ -13,9 +13,7 @@ These two we worked on improving functionality with some added features.
 
 ###Apr 11, 2023
 * Updated uploadPicRoom
-* 
-### Apr 8, 2023
-* 
+
 
 ### Apr 6, 2023
 * cleaned up code
