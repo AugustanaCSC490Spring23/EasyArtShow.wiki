@@ -1,3 +1,32 @@
+### Week 12, 13:
+
+These two we worked on improving functionality with some added features. 
+
+### Apr 21,2023
+* Updated create room
+* Finished Moving image storage to firebase to allow auto update on
+### Apr 20,2023
+* added public and private features to the rooms
+
+###Apr 18, 2023
+* Created room firestore
+
+###Apr 11, 2023
+* Updated uploadPicRoom
+* 
+### Apr 8, 2023
+* 
+
+### Apr 6, 2023
+* cleaned up code
+
+### Apr 3, 2023
+* styled art board
+
+### Mar 19, 2023
+* Did About and Contact Us page 
+
+
 ### Week 10, 11:
 Sprinting towards Sprint 2, we target to bring back a functional Slideshow which used to work but did not display images in full-screen. For the old version of Slideshow, we use **LightGallery** library but it provides little customizations so we have been looking for alternatives. For Sprint 2 demo, we're using **react-responsive-carousel** as it gives us more control over our "slides", i.d autoplay, infinitely looping, callbak handles... Still, the slides are only "100% full viewport" instead of "100% screen size", which is a problem we still need to address.
 
@@ -8,13 +37,6 @@ Quin is working on the 3D components and learning how to use Three.js in React v
 <img width="1284" alt="Strawberry" src="https://user-images.githubusercontent.com/66185997/232832589-bc7a5cdf-d5ef-46d3-a8c4-3157fa887019.png">
 
 Now that we have the core functionalities for Vicky's use case, we have been doing some research on what other features we might be interested in building. We also improve the front-end and clean up our codebase a little along the way.
-
-### Apr 21,2023
-* Moved image storage to firebase to allow auto update on
-
-### Apr 20,2023
-* added public and private features to the rooms
-
 
 ### Mar 9, 2023
 * Added share component which led to QR code and passcode. 
@@ -76,3 +98,6 @@ Now that we have the core functionalities for Vicky's use case, we have been doi
 * GitHub repo created. 
 * Created React application with Firebase and Routes (react-router-dom) for navigation. 
 * React hooks were applied. 
+
+
+
