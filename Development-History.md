@@ -8,10 +8,10 @@ These two we worked on improving functionality with some added features.
 ### Apr 20,2023
 * added public and private features to the rooms
 
-###Apr 18, 2023
+### Apr 18, 2023
 * Created room firestore
 
-###Apr 11, 2023
+### Apr 11, 2023
 * Updated uploadPicRoom
 
 
