@@ -1,6 +1,6 @@
 ### Week 12, 13:
 
-These two we worked on improving functionality with some added features. 
+These two weeks we worked on improving functionality with some added features. 
 
 Nhi finally has a working slideshow with some customs. There was certain difficulties when using "non-mature" library (ie. react-responsive-carousel library) as the documentation is not very thorough and customization is limited. But we found ways to go around that issues :) The next step is providing the host the ability to modify the slideshow: toggle autoplay, infinite looping; time duration of each slide; whether to include art title, description, contributor,... But for now, a slide with full information looks like this:
 
