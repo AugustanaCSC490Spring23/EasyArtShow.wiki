@@ -1,5 +1,10 @@
-### Week 12, 13:
+### Week 14:
+After much struggle, Nhi has had a working setting menu for the slideshow which gives the host the ability to manipulate slide add-ons. This `settingModal` will feed all states into `/slideshow` route and adjust the slide content accordingly.
+![Screenshot 2023-05-15 at 9 23 57 PM](https://github.com/AugustanaCSC490Spring23/EasyArtShow/assets/66185997/66ba75f9-9e33-4fbd-9fe2-b17b79311fa1)
 
+Going forward, Nhi will continue to improve the front-end, clean up any redundant and make everything consistent.
+
+### Week 12, 13:
 These two weeks we worked on improving functionality with some added features. 
 
 Nhi finally has a working slideshow with some customs. There was certain difficulties when using immature library (ie. react-responsive-carousel library) as the documentation is not very thorough and customization is limited. But we found ways to go around that issues :) The next step is **providing the host the ability to modify the slideshow**: toggle autoplay, infinite looping; time duration of each slide; whether to include art title, description, contributor,... But for now, a slide with full information looks like this:
