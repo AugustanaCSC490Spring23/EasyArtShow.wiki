@@ -53,7 +53,7 @@ Now that we have the core functionalities for Vicky's use case, we have been doi
 *Author: Nhi Hoang*
 * This 2 weeks we focused on improving the front-end CSS. 
 * Mahlet and Chris added a functions to have private and public rooms. Private rooms won't be found unless you know the passcode. 
-* 
+
 ![](https://hackmd.io/_uploads/H1DOs9prn.png)
 
 ## Weel 6:
