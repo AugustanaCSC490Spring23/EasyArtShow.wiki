@@ -5,7 +5,13 @@
 * Code was added with doc strings
 * AI Dall-E image generation was added. Enjoy!!
 * We also added Steve on the front-page so that people can play with him when visiting our site. Have funs!
-![](https://hackmd.io/_uploads/BJGRdqpH3.png)
+![
+<img width="1440" alt="Screenshot 2023-05-26 at 5 01 44 PM" src="https://github.com/AugustanaCSC490Spring23/EasyArtShow/assets/71457193/7a49d78f-1f3e-405f-8967-c8a36a0da45f">
+]
+<img width="1438" alt="Screenshot 2023-05-26 at 5 02 02 PM" src="https://github.com/AugustanaCSC490Spring23/EasyArtShow/assets/71457193/808247ab-105c-4919-b2c1-066ec8683588">
+
+(https://hackmd.io/_uploads/BJGRdqpH3.png)
+
 
 
 ## Week 14:
